@@ -1,0 +1,18 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local data
+Saves/
+Nitrox/
+server.cfg
+
+# Logs
+*.log
+
+# Docker
+**/docker-compose.override.yml
